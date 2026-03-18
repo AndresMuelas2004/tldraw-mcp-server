@@ -1,0 +1,38 @@
+{
+  "name": "tldraw-mcp-server",
+  "version": "1.0.0",
+  "description": "Full-featured MCP server for creating and editing tldraw documents programmatically",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/amuelli/tldraw-mcp-server.git"
+  },
+  "keywords": [
+    "tldraw",
+    "mcp",
+    "model-context-protocol",
+    "diagram",
+    "whiteboard",
+    "claude",
+    "ai-tools"
+  ],
+  "author": "amuelli",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/amuelli/tldraw-mcp-server/issues"
+  },
+  "homepage": "https://github.com/amuelli/tldraw-mcp-server#readme",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "@types/node": "^22.0.0"
+  }
+}
