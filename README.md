@@ -24,7 +24,7 @@ The Model Context Protocol is an open standard that allows AI models to interact
 ## Installation
 
 ```bash
-git clone https://github.com/amuelli/tldraw-mcp-server.git
+git clone https://github.com/AndresMuelas2004/tldraw-mcp-server.git
 cd tldraw-mcp-server
 npm install
 npm run build

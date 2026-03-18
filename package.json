@@ -10,7 +10,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/amuelli/tldraw-mcp-server.git"
+    "url": "git+https://github.com/AndresMuelas2004/tldraw-mcp-server.git"
   },
   "keywords": [
     "tldraw",
@@ -21,12 +21,12 @@
     "claude",
     "ai-tools"
   ],
-  "author": "amuelli",
+  "author": "AndresMuelas2004",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/amuelli/tldraw-mcp-server/issues"
+    "url": "https://github.com/AndresMuelas2004/tldraw-mcp-server/issues"
   },
-  "homepage": "https://github.com/amuelli/tldraw-mcp-server#readme",
+  "homepage": "https://github.com/AndresMuelas2004/tldraw-mcp-server#readme",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.12.1",
     "zod": "^3.23.8"
